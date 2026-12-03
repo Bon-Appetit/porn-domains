@@ -16,12 +16,11 @@ DNS filtering works at the domain level, not at the page or URL level. Blocking 
 
 ## Support the project
 
-[![Donate with Buy me a Coffee](https://bon-appetit.github.io/assets/images/bmc-orange-button@200x56.png)](https://buymeacoffee.com/CodeAlDente)
+If you find this project useful, consider supporting its ongoing maintenance and development.
 
-Contributions, feedback, and optional donations help maintain the list and its sources.
+Contributions, feedback, and optional donations help maintain the list, review its entries, and keep its sources up to date.
 
-> [!IMPORTANT]
-> **Using the list commercially?** Maintaining and reviewing a regularly updated dataset takes ongoing work. Commercial users are welcome to contribute improvements or support the project financially. [Click here to donate.](https://buymeacoffee.com/CodeAlDente)
+- [Donate to this project](https://codealdente.ovh/#donate)
 
 ## Live search
 

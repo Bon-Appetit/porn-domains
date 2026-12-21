@@ -1,19 +1,19 @@
 {
   "blocklist": {
-    "name": "block.3b3d01500e.fa00f4.txt",
-    "raw_url": "https://raw.githubusercontent.com/Bon-Appetit/porn-domains/33824747f9d009830e83270595e09bb891df0401/block.3b3d01500e.fa00f4.txt",
-    "updated": "2026-12-20T08:31:23Z",
-    "updated_format": "December 20, 2026 08:31:23 UTC",
-    "lines": 400590,
-    "lines_format": "400590",
-    "size": 6276979,
-    "size_format": "6.0 MB"
+    "name": "block.eec1d4383d.839a9f.txt",
+    "raw_url": "https://raw.githubusercontent.com/Bon-Appetit/porn-domains/55a064a137d470079e18553e026e9e67dbd5a098/block.eec1d4383d.839a9f.txt",
+    "updated": "2026-12-21T08:30:36Z",
+    "updated_format": "December 21, 2026 08:30:36 UTC",
+    "lines": 428204,
+    "lines_format": "428204",
+    "size": 6686711,
+    "size_format": "6.4 MB"
   },
   "allowlist": {
-    "name": "allow.a2a527905e.1eed4d.txt",
-    "raw_url": "https://raw.githubusercontent.com/Bon-Appetit/porn-domains/33824747f9d009830e83270595e09bb891df0401/allow.a2a527905e.1eed4d.txt",
-    "updated": "2026-12-20T08:31:23Z",
-    "updated_format": "December 20, 2026 08:31:23 UTC",
+    "name": "allow.a2a527905e.a592c9.txt",
+    "raw_url": "https://raw.githubusercontent.com/Bon-Appetit/porn-domains/55a064a137d470079e18553e026e9e67dbd5a098/allow.a2a527905e.a592c9.txt",
+    "updated": "2026-12-21T08:30:36Z",
+    "updated_format": "December 21, 2026 08:30:36 UTC",
     "lines": 15109,
     "lines_format": "15109",
     "size": 198742,
